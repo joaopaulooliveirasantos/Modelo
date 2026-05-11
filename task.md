@@ -1,0 +1,8 @@
+- [ ] Criar arquivo `requirements.txt` com dependências (pandas, MetaTrader5, pandas-ta, prophet, plotly).
+- [ ] Criar estrutura do arquivo `winfut_analyzer.py`.
+- [ ] Implementar conexão com MT5 e coleta de dados do WINFUT.
+- [ ] Implementar cálculos de Análise Técnica (Bandas de Bollinger, RSI, MACD, Suportes/Resistências).
+- [ ] Implementar rotina de treinamento e predição com o `prophet`.
+- [ ] Implementar visualização interativa com `plotly` juntando dados, indicadores e previsão.
+- [ ] Instalar dependências via terminal.
+- [ ] Executar o script para verificar o resultado (depende do MT5 estar instalado e rodando).
